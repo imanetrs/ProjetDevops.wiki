@@ -32,7 +32,7 @@ Workflow Git
 * Branche principale : main (version stable).
 * Branches de développement : feature/[nom] (ex: feature/crud-tutorials).
 * Procédure :
-* 1. Créer une branche depuis main.
-* 1. Merge Request après revue de code.
+> Créer une branche depuis main.
+> Merge Request après revue de code.
 * Utilisation de tags pour les versions (ex: v1.0.0).
  
