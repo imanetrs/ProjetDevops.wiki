@@ -47,12 +47,8 @@ Fonctionnalités secondaires
 # Gestion de Code Source
 
 Workflow Git
-* Branche principale : main (version stable).
-* Branches de développement : feature/[nom] (ex: feature/crud-tutorials).
-* Procédure :
-Créer une branche depuis main.
-Merge Request après revue de code.
-* Utilisation de tags pour les versions (ex: v1.0.0).
+* Branche principale : Master / Main par default.
+* Branches de développement : develop / feature/add-login / release/v1.1.0
 
 Outils
 * Backend : Spring Boot 3, Java 17.
